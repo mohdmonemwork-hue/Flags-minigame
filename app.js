@@ -1715,4 +1715,20 @@ const countries = [
     flag: "flags/zw.svg",
   },
 ];
-console.log(countries[0]);
+// console.log(countries[0]);
+
+/*---------------------------- Variables (state) ----------------------------*/
+let correctAnswer = null;
+let answerAttempts = 6;
+let guesses = [];
+/*------------------------ Cached Element References ------------------------*/
+const flagImageElement = document.getElementById("flagsImage");
+/*-------------------------------- Functions --------------------------------*/
+function RandomFlag() {
+  const randomIndex = Math.floor(Math.random() * countries.length);
+  correctAnswer = countries[randomIndex];
+  console.log(correctAnswer);
+  flagImageElement.src = correctAnswer.flag;
+}
+RandomFlag();
+/*----------------------------- Event Listeners -----------------------------*/
