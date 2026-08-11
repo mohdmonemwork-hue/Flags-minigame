@@ -19,3 +19,7 @@
   margin-right: 4px;
   margin-top: 4px;
 }
+a {
+  text-decoration: none;
+  text-decoration-line: none;
+}

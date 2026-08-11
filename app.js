@@ -1801,7 +1801,7 @@ function DisplayGuessesHistory() {
     if (
       GuessContinent.textContent === correctAnswer.continent.toLocaleLowerCase()
     ) {
-      console.log("SAME CONTINEENT");
+      // console.log("SAME CONTINEENT");
       GuessContinent.classList.add("Guess-Continent-correct");
     } else {
       GuessContinent.classList.add("Guess-Continent-false");
