@@ -1740,16 +1740,29 @@ function Guess(Event) {
   // if the gussed country is Correct display the whole array
   const Val = guessTextElement.value.toLowerCase();
   // console.log(Val);
-  if (Val === correctAnswer.name.toLowerCase()) {
+  if (Val === correctAnswer.name.toLowerCase() && answerAttempts !== 0) {
     console.log("Correct");
-    messageElement.textContent = "congratulation you have won";
+    messageElement.textContent =
+      "congratulation you have won in " + answerAttempts + " attempts";
+  } else if (Val !== correctAnswer.name.toLowerCase() && answerAttempts !== 0) {
+    gussedCountry = countries.find((counrty) => {
+      return counrty.name.toLocaleLowerCase() === Val.toLocaleLowerCase();
+    });
+    if (gussedCountry) {
+      guesses.push(gussedCountry);
+      console.log("Wrong");
+      answerAttempts--;
+      messageElement.textContent = "attempts left: " + answerAttempts;
+      console.log(guesses);
+    } else {
+      console.log("no country with that name");
+    }
   } else {
     console.log("You lose" + correctAnswer.name);
     messageElement.textContent =
-      "You lose" + " and the correct answer is:  " + correctAnswer.name;
+      "You lose" + " and the correct answer is " + correctAnswer.name;
   }
 }
-
 RandomFlag();
 /*----------------------------- Event Listeners -----------------------------*/
 guessButtonElement.addEventListener("click", Guess);
