@@ -1731,6 +1731,7 @@ const countryNameListElement = document.querySelector("#countryNameList");
 const DisplayGuessesHistoryElement = document.querySelector(
   "#DisplayGuessesHistory",
 );
+const playAgainButtonElement = document.querySelector("#playAgainButton");
 /*-------------------------------- Functions --------------------------------*/
 function RandomFlag() {
   const randomIndex = Math.floor(Math.random() * countries.length);
@@ -1749,7 +1750,7 @@ function Guess(Event) {
   if (Val === correctAnswer.name.toLowerCase() && answerAttempts !== 0) {
     console.log("Correct");
     messageElement.textContent =
-      "congratulation you have won in " + answerAttempts + " attempts";
+      "congratulation you have guessed the correct answer ";
   } else if (Val !== correctAnswer.name.toLowerCase() && answerAttempts !== 0) {
     gussedCountry = countries.find((counrty) => {
       return counrty.name.toLocaleLowerCase() === Val.toLocaleLowerCase();
@@ -1779,14 +1780,21 @@ function FillCountryList() {
 }
 function DisplayGuessesHistory() {
   guesses.forEach((guess) => {
-    const row = document.createElement("div");
-    row.classList.add("guess-row");
-    row.textContent =
+    const guessRow = document.createElement("div");
+    guessRow.textContent =
       guess.name + " " + guess.continent + " " + guess.population;
-    DisplayGuessesHistoryElement.appendChild(row);
+    DisplayGuessesHistoryElement.appendChild(guessRow);
   });
 }
+function Reset() {
+  answerAttempts = 6;
+  guesses = [];
+  gussedCountry = null;
+  messageElement.textContent = "";
+  guessTextElement.value = "";
 
+  RandomFlag();
+}
 FillCountryList();
 RandomFlag();
 /*----------------------------- Event Listeners -----------------------------*/
@@ -1799,3 +1807,4 @@ window.addEventListener("keydown", (event) => {
     Guess();
   }
 });
+playAgainButtonElement.addEventListener("click", Reset);
