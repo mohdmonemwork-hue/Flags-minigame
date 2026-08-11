@@ -1779,7 +1779,10 @@ function FillCountryList() {
   });
 }
 function DisplayGuessesHistory() {
+  DisplayGuessesHistoryElement.textContent = " ";
   guesses.forEach((guess) => {
+    // document.getElementById("#DisplayGuessesHistory").innerHTML = null;
+
     const guessRow = document.createElement("div");
     guessRow.textContent =
       guess.name + " " + guess.continent + " " + guess.population;
@@ -1790,6 +1793,7 @@ function Reset() {
   answerAttempts = 6;
   guesses = [];
   gussedCountry = null;
+  DisplayGuessesHistoryElement.textContent = " ";
   messageElement.textContent = "";
   guessTextElement.value = "";
 
