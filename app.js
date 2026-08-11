@@ -1779,13 +1779,46 @@ function FillCountryList() {
   });
 }
 function DisplayGuessesHistory() {
-  DisplayGuessesHistoryElement.textContent = " ";
+  DisplayGuessesHistoryElement.innerHTML = " ";
   guesses.forEach((guess) => {
     // document.getElementById("#DisplayGuessesHistory").innerHTML = null;
-
     const guessRow = document.createElement("div");
-    guessRow.textContent =
-      guess.name + " " + guess.continent + " " + guess.population;
+    guessRow.classList.add("Guess-Row");
+    // guessRow.textContent =
+    //   guess.name + " " + guess.continent + " " + guess.population;
+    // DisplayGuessesHistoryElement.appendChild(guessRow);
+
+    const GuessName = document.createElement("span");
+    GuessName.classList.add("Guess-name");
+    GuessName.textContent = guess.name;
+
+    const GuessContinent = document.createElement("span");
+    GuessContinent.classList.add("Guess-continent");
+    GuessContinent.textContent = guess.continent;
+
+    if (GuessContinent === correctAnswer.continent) {
+      GuessContinent.classList.add("Guess-continent-correct");
+    } else if (GuessContinent !== correctAnswer.continent) {
+      GuessContinent.classList.add("Guess-continent-false");
+    }
+
+    const GuessPopulation = document.createElement("span");
+    GuessPopulation.classList.add("Guess-Population");
+
+    if (guess.population > correctAnswer.population) {
+      GuessPopulation.textContent = guess.population + " v";
+      GuessPopulation.classList.add("GuessPopulation-Higher");
+    } else if (guess.population < correctAnswer.population) {
+      GuessPopulation.textContent = guess.population + "^";
+      GuessPopulation.classList.add("GuessPopulation-Lower");
+    } else {
+      GuessPopulation.classList.add("GuessPopulation-correct");
+      GuessPopulation.textContent = guess.population;
+    }
+    guessRow.appendChild(GuessName);
+    guessRow.appendChild(GuessContinent);
+    guessRow.appendChild(GuessPopulation);
+
     DisplayGuessesHistoryElement.appendChild(guessRow);
   });
 }
