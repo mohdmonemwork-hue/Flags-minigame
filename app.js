@@ -538,13 +538,13 @@ const countries = [
   //     population: 277679,
   //     flag: "flags/pf.svg",
   //   },
-  {
-    code: "tf",
-    name: "French Southern Territories",
-    continent: "Africa",
-    population: 0,
-    flag: "flags/tf.svg",
-  },
+  // {
+  //   code: "tf",
+  //   name: "French Southern Territories",
+  //   continent: "Africa",
+  //   population: 0,
+  //   flag: "flags/tf.svg",
+  // },
   {
     code: "ga",
     name: "Gabon",
@@ -1789,27 +1789,32 @@ function DisplayGuessesHistory() {
     // DisplayGuessesHistoryElement.appendChild(guessRow);
 
     const GuessName = document.createElement("span");
-    GuessName.classList.add("Guess-name");
+    GuessName.classList.add("Guess-Name");
     GuessName.textContent = guess.name;
 
     const GuessContinent = document.createElement("span");
-    GuessContinent.classList.add("Guess-continent");
-    GuessContinent.textContent = guess.continent;
+    // GuessContinent.classList.add("Guess-Continent");
+    GuessContinent.textContent = guess.continent.toLocaleLowerCase();
 
-    if (GuessContinent === correctAnswer.continent) {
-      GuessContinent.classList.add("Guess-continent-correct");
-    } else if (GuessContinent !== correctAnswer.continent) {
-      GuessContinent.classList.add("Guess-continent-false");
+    // console.log(`guess continent `, GuessContinent);
+    // console.log(`correct answer `, correctAnswer);
+    if (
+      GuessContinent.textContent === correctAnswer.continent.toLocaleLowerCase()
+    ) {
+      console.log("SAME CONTINEENT");
+      GuessContinent.classList.add("Guess-Continent-correct");
+    } else {
+      GuessContinent.classList.add("Guess-Continent-false");
     }
 
     const GuessPopulation = document.createElement("span");
     GuessPopulation.classList.add("Guess-Population");
 
     if (guess.population > correctAnswer.population) {
-      GuessPopulation.textContent = guess.population + " v";
+      GuessPopulation.textContent = guess.population + "🔽";
       GuessPopulation.classList.add("GuessPopulation-Higher");
     } else if (guess.population < correctAnswer.population) {
-      GuessPopulation.textContent = guess.population + "^";
+      GuessPopulation.textContent = guess.population + "🔼";
       GuessPopulation.classList.add("GuessPopulation-Lower");
     } else {
       GuessPopulation.classList.add("GuessPopulation-correct");

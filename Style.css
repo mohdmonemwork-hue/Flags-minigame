@@ -1,3 +1,21 @@
 #Flags {
   border: 5px solid black;
 }
+.Guess-Continent-correct {
+  background-color: green;
+}
+.Guess-Continent-false {
+  background-color: red;
+}
+.GuessPopulation-Higher {
+  background-color: yellow;
+}
+.GuessPopulation-Lower {
+  background-color: orange;
+}
+.Guess-Row {
+  border: 1px solid black;
+  padding: 4px 10px;
+  margin-right: 4px;
+  margin-top: 4px;
+}
