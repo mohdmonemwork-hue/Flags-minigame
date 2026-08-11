@@ -1728,6 +1728,9 @@ const guessTextElement = document.querySelector("#guessTextBox");
 const guessButtonElement = document.querySelector("#guessBotton");
 const messageElement = document.querySelector("#message");
 const countryNameListElement = document.querySelector("#countryNameList");
+const DisplayGuessesHistoryElement = document.querySelector(
+  "#DisplayGuessesHistory",
+);
 /*-------------------------------- Functions --------------------------------*/
 function RandomFlag() {
   const randomIndex = Math.floor(Math.random() * countries.length);
@@ -1772,6 +1775,15 @@ function FillCountryList() {
     const option = document.createElement("option");
     option.value = country.name;
     countryNameListElement.appendChild(option);
+  });
+}
+function DisplayGuessesHistory() {
+  guesses.forEach((guess) => {
+    const row = document.createElement("div");
+    row.classList.add("guess-row");
+    row.textContent =
+      guess.name + " " + guess.continent + " " + guess.population;
+    DisplayGuessesHistoryElement.appendChild(row);
   });
 }
 
