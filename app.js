@@ -1727,7 +1727,7 @@ const flagImageElement = document.querySelector("#flagsImage");
 const guessTextElement = document.querySelector("#guessTextBox");
 const guessButtonElement = document.querySelector("#guessBotton");
 const messageElement = document.querySelector("#message");
-
+const countryNameListElement = document.querySelector("#countryNameList");
 /*-------------------------------- Functions --------------------------------*/
 function RandomFlag() {
   const randomIndex = Math.floor(Math.random() * countries.length);
@@ -1738,6 +1738,9 @@ function RandomFlag() {
 function Guess(Event) {
   // if guess button pressed inter the nested between two conditions
   // if the gussed country is Correct display the whole array
+  if (answerAttempts === 0) {
+    return (messageElement.textContent = "no attempts left");
+  }
   const Val = guessTextElement.value.toLowerCase();
   // console.log(Val);
   if (Val === correctAnswer.name.toLowerCase() && answerAttempts !== 0) {
@@ -1752,6 +1755,7 @@ function Guess(Event) {
       guesses.push(gussedCountry);
       console.log("Wrong");
       answerAttempts--;
+      DisplayGuessesHistory();
       messageElement.textContent = "attempts left: " + answerAttempts;
       console.log(guesses);
     } else {
@@ -1763,6 +1767,15 @@ function Guess(Event) {
       "You lose" + " and the correct answer is " + correctAnswer.name;
   }
 }
+function FillCountryList() {
+  countries.forEach((country) => {
+    const option = document.createElement("option");
+    option.value = country.name;
+    countryNameListElement.appendChild(option);
+  });
+}
+
+FillCountryList();
 RandomFlag();
 /*----------------------------- Event Listeners -----------------------------*/
 guessButtonElement.addEventListener("click", Guess);
