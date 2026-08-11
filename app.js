@@ -6,13 +6,13 @@ const countries = [
     population: 37172386,
     flag: "flags/af.svg",
   },
-  {
-    code: "ax",
-    name: "Aland Islands",
-    continent: "Europe",
-    population: 30500,
-    flag: "flags/ax.svg",
-  },
+  //   {
+  //     code: "ax",
+  //     name: "Aland Islands",
+  //     continent: "Europe",
+  //     population: 30500,
+  //     flag: "flags/ax.svg",
+  //   },
   {
     code: "al",
     name: "Albania",
@@ -48,20 +48,20 @@ const countries = [
     population: 30809762,
     flag: "flags/ao.svg",
   },
-  {
-    code: "ai",
-    name: "Anguilla",
-    continent: "North America",
-    population: 15094,
-    flag: "flags/ai.svg",
-  },
-  {
-    code: "ag",
-    name: "Antigua and Barbuda",
-    continent: "North America",
-    population: 96286,
-    flag: "flags/ag.svg",
-  },
+  //   {
+  //     code: "ai",
+  //     name: "Anguilla",
+  //     continent: "North America",
+  //     population: 15094,
+  //     flag: "flags/ai.svg",
+  //   },
+  // {
+  //   code: "ag",
+  //   name: "Antigua and Barbuda",
+  //   continent: "North America",
+  //   population: 96286,
+  //   flag: "flags/ag.svg",
+  // },
   {
     code: "ar",
     name: "Argentina",
@@ -146,13 +146,13 @@ const countries = [
     population: 11433256,
     flag: "flags/be.svg",
   },
-  {
-    code: "bz",
-    name: "Belize",
-    continent: "North America",
-    population: 383071,
-    flag: "flags/bz.svg",
-  },
+  // {
+  //   code: "bz",
+  //   name: "Belize",
+  //   continent: "North America",
+  //   population: 383071,
+  //   flag: "flags/bz.svg",
+  // },
   {
     code: "bj",
     name: "Benin",
@@ -181,13 +181,13 @@ const countries = [
     population: 11353142,
     flag: "flags/bo.svg",
   },
-  {
-    code: "bq",
-    name: "Bonaire, Sint Eustatius and Saba",
-    continent: "South America",
-    population: 26200,
-    flag: "flags/bq.svg",
-  },
+  //   {
+  //     code: "bq",
+  //     name: "Bonaire, Sint Eustatius and Saba",
+  //     continent: "South America",
+  //     population: 26200,
+  //     flag: "flags/bq.svg",
+  //   },
   {
     code: "ba",
     name: "Bosnia and Herzegovina",
@@ -209,13 +209,13 @@ const countries = [
     population: 209469333,
     flag: "flags/br.svg",
   },
-  {
-    code: "io",
-    name: "British Indian Ocean Territory",
-    continent: "Asia",
-    population: 0,
-    flag: "flags/io.svg",
-  },
+  //   {
+  //     code: "io",
+  //     name: "British Indian Ocean Territory",
+  //     continent: "Asia",
+  //     population: 0,
+  //     flag: "flags/io.svg",
+  //   },
   {
     code: "bn",
     name: "Brunei Darussalam",
@@ -272,13 +272,13 @@ const countries = [
     population: 37057765,
     flag: "flags/ca.svg",
   },
-  {
-    code: "ky",
-    name: "Cayman Islands",
-    continent: "North America",
-    population: 64174,
-    flag: "flags/ky.svg",
-  },
+  //   {
+  //     code: "ky",
+  //     name: "Cayman Islands",
+  //     continent: "North America",
+  //     population: 64174,
+  //     flag: "flags/ky.svg",
+  //   },
   {
     code: "cf",
     name: "Central African Republic",
@@ -314,13 +314,13 @@ const countries = [
     population: 1402,
     flag: "flags/cx.svg",
   },
-  {
-    code: "cc",
-    name: "Cocos (Keeling) Islands",
-    continent: "Asia",
-    population: 596,
-    flag: "flags/cc.svg",
-  },
+  //   {
+  //     code: "cc",
+  //     name: "Cocos (Keeling) Islands",
+  //     continent: "Asia",
+  //     population: 596,
+  //     flag: "flags/cc.svg",
+  //   },
   {
     code: "co",
     name: "Colombia",
@@ -328,20 +328,20 @@ const countries = [
     population: 49648685,
     flag: "flags/co.svg",
   },
-  {
-    code: "km",
-    name: "Comoros",
-    continent: "Africa",
-    population: 832322,
-    flag: "flags/km.svg",
-  },
-  {
-    code: "ck",
-    name: "Cook Islands",
-    continent: "Oceania",
-    population: 17379,
-    flag: "flags/ck.svg",
-  },
+  //   {
+  //     code: "km",
+  //     name: "Comoros",
+  //     continent: "Africa",
+  //     population: 832322,
+  //     flag: "flags/km.svg",
+  //   },
+  //   {
+  //     code: "ck",
+  //     name: "Cook Islands",
+  //     continent: "Oceania",
+  //     population: 17379,
+  //     flag: "flags/ck.svg",
+  //   },
   {
     code: "cr",
     name: "Costa Rica",
@@ -412,13 +412,13 @@ const countries = [
     population: 958920,
     flag: "flags/dj.svg",
   },
-  {
-    code: "dm",
-    name: "Dominica",
-    continent: "North America",
-    population: 71625,
-    flag: "flags/dm.svg",
-  },
+  // {
+  //   code: "dm",
+  //   name: "Dominica",
+  //   continent: "North America",
+  //   population: 71625,
+  //   flag: "flags/dm.svg",
+  // },
   {
     code: "do",
     name: "Dominican Republic",
@@ -447,13 +447,13 @@ const countries = [
     population: 6420744,
     flag: "flags/sv.svg",
   },
-  {
-    code: "gq",
-    name: "Equatorial Guinea",
-    continent: "Africa",
-    population: 1308974,
-    flag: "flags/gq.svg",
-  },
+  //   {
+  //     code: "gq",
+  //     name: "Equatorial Guinea",
+  //     continent: "Africa",
+  //     population: 1308974,
+  //     flag: "flags/gq.svg",
+  //   },
   {
     code: "er",
     name: "Eritrea",
@@ -496,13 +496,13 @@ const countries = [
     population: 48497,
     flag: "flags/fo.svg",
   },
-  {
-    code: "fm",
-    name: "Federated States of Micronesia",
-    continent: "Oceania",
-    population: 113000,
-    flag: "flags/fm.svg",
-  },
+  //   {
+  //     code: "fm",
+  //     name: "Federated States of Micronesia",
+  //     continent: "Oceania",
+  //     population: 113000,
+  //     flag: "flags/fm.svg",
+  //   },
   {
     code: "fj",
     name: "Fiji",
@@ -524,20 +524,20 @@ const countries = [
     population: 66977107,
     flag: "flags/fr.svg",
   },
-  {
-    code: "gf",
-    name: "French Guiana",
-    continent: "South America",
-    population: 290691,
-    flag: "flags/gf.svg",
-  },
-  {
-    code: "pf",
-    name: "French Polynesia",
-    continent: "Oceania",
-    population: 277679,
-    flag: "flags/pf.svg",
-  },
+  //   {
+  //     code: "gf",
+  //     name: "French Guiana",
+  //     continent: "South America",
+  //     population: 290691,
+  //     flag: "flags/gf.svg",
+  //   },
+  //   {
+  //     code: "pf",
+  //     name: "French Polynesia",
+  //     continent: "Oceania",
+  //     population: 277679,
+  //     flag: "flags/pf.svg",
+  //   },
   {
     code: "tf",
     name: "French Southern Territories",
@@ -608,13 +608,13 @@ const countries = [
     population: 111454,
     flag: "flags/gd.svg",
   },
-  {
-    code: "gp",
-    name: "Guadeloupe",
-    continent: "North America",
-    population: 395700,
-    flag: "flags/gp.svg",
-  },
+  //   {
+  //     code: "gp",
+  //     name: "Guadeloupe",
+  //     continent: "North America",
+  //     population: 395700,
+  //     flag: "flags/gp.svg",
+  //   },
   {
     code: "gu",
     name: "Guam",
@@ -666,7 +666,7 @@ const countries = [
   },
   {
     code: "va",
-    name: "Holy See",
+    name: "vatican city",
     continent: "Europe",
     population: 800,
     flag: "flags/va.svg",
@@ -713,13 +713,13 @@ const countries = [
     population: 267663435,
     flag: "flags/id.svg",
   },
-  {
-    code: "ir",
-    name: "Iran",
-    continent: "Asia",
-    population: 81800269,
-    flag: "flags/ir.svg",
-  },
+  //   {
+  //     code: "ir",
+  //     name: "Iran",
+  //     continent: "Asia",
+  //     population: 81800269,
+  //     flag: "flags/ir.svg",
+  //   },
   {
     code: "iq",
     name: "Iraq",
@@ -790,13 +790,13 @@ const countries = [
     population: 51393010,
     flag: "flags/ke.svg",
   },
-  {
-    code: "ki",
-    name: "Kiribati",
-    continent: "Oceania",
-    population: 115847,
-    flag: "flags/ki.svg",
-  },
+  //   {
+  //     code: "ki",
+  //     name: "Kiribati",
+  //     continent: "Oceania",
+  //     population: 115847,
+  //     flag: "flags/ki.svg",
+  //   },
   {
     code: "kw",
     name: "Kuwait",
@@ -923,13 +923,13 @@ const countries = [
     population: 484630,
     flag: "flags/mt.svg",
   },
-  {
-    code: "mh",
-    name: "Marshall Islands",
-    continent: "Oceania",
-    population: 58413,
-    flag: "flags/mh.svg",
-  },
+  //   {
+  //     code: "mh",
+  //     name: "Marshall Islands",
+  //     continent: "Oceania",
+  //     population: 58413,
+  //     flag: "flags/mh.svg",
+  //   },
   {
     code: "mq",
     name: "Martinique",
@@ -944,20 +944,20 @@ const countries = [
     population: 4403319,
     flag: "flags/mr.svg",
   },
-  {
-    code: "mu",
-    name: "Mauritius",
-    continent: "Africa",
-    population: 1265303,
-    flag: "flags/mu.svg",
-  },
-  {
-    code: "yt",
-    name: "Mayotte",
-    continent: "Africa",
-    population: 270372,
-    flag: "flags/yt.svg",
-  },
+  //   {
+  //     code: "mu",
+  //     name: "Mauritius",
+  //     continent: "Africa",
+  //     population: 1265303,
+  //     flag: "flags/mu.svg",
+  //   },
+  //   {
+  //     code: "yt",
+  //     name: "Mayotte",
+  //     continent: "Africa",
+  //     population: 270372,
+  //     flag: "flags/yt.svg",
+  //   },
   {
     code: "mx",
     name: "Mexico",
@@ -993,13 +993,13 @@ const countries = [
     population: 631219,
     flag: "flags/me.svg",
   },
-  {
-    code: "ms",
-    name: "Montserrat",
-    continent: "North America",
-    population: 5900,
-    flag: "flags/ms.svg",
-  },
+  // {
+  //   code: "ms",
+  //   name: "Montserrat",
+  //   continent: "North America",
+  //   population: 5900,
+  //   flag: "flags/ms.svg",
+  // },
   {
     code: "ma",
     name: "Morocco",
@@ -1049,13 +1049,13 @@ const countries = [
     population: 17231624,
     flag: "flags/nl.svg",
   },
-  {
-    code: "nc",
-    name: "New Caledonia",
-    continent: "Oceania",
-    population: 284060,
-    flag: "flags/nc.svg",
-  },
+  //   {
+  //     code: "nc",
+  //     name: "New Caledonia",
+  //     continent: "Oceania",
+  //     population: 284060,
+  //     flag: "flags/nc.svg",
+  //   },
   {
     code: "nz",
     name: "New Zealand",
@@ -1091,13 +1091,13 @@ const countries = [
     population: 1624,
     flag: "flags/nu.svg",
   },
-  {
-    code: "nf",
-    name: "Norfolk Island",
-    continent: "Oceania",
-    population: 2169,
-    flag: "flags/nf.svg",
-  },
+  //   {
+  //     code: "nf",
+  //     name: "Norfolk Island",
+  //     continent: "Oceania",
+  //     population: 2169,
+  //     flag: "flags/nf.svg",
+  //   },
   {
     code: "kp",
     name: "North Korea",
@@ -1112,13 +1112,13 @@ const countries = [
     population: 2084367,
     flag: "flags/mk.svg",
   },
-  {
-    code: "mp",
-    name: "Northern Mariana Islands",
-    continent: "Oceania",
-    population: 56882,
-    flag: "flags/mp.svg",
-  },
+  //   {
+  //     code: "mp",
+  //     name: "Northern Mariana Islands",
+  //     continent: "Oceania",
+  //     population: 56882,
+  //     flag: "flags/mp.svg",
+  //   },
   {
     code: "no",
     name: "Norway",
@@ -1182,13 +1182,13 @@ const countries = [
     population: 106651922,
     flag: "flags/ph.svg",
   },
-  {
-    code: "pn",
-    name: "Pitcairn",
-    continent: "Oceania",
-    population: 67,
-    flag: "flags/pn.svg",
-  },
+  //   {
+  //     code: "pn",
+  //     name: "Pitcairn",
+  //     continent: "Oceania",
+  //     population: 67,
+  //     flag: "flags/pn.svg",
+  //   },
   {
     code: "pl",
     name: "Poland",
@@ -1245,34 +1245,34 @@ const countries = [
     population: 12301939,
     flag: "flags/rw.svg",
   },
-  {
-    code: "re",
-    name: "Réunion",
-    continent: "Africa",
-    population: 859959,
-    flag: "flags/re.svg",
-  },
-  {
-    code: "bl",
-    name: "Saint Barthélemy",
-    continent: "North America",
-    population: 10000,
-    flag: "flags/bl.svg",
-  },
-  {
-    code: "sh",
-    name: "Saint Helena, Ascension and Tristan da Cunha",
-    continent: "Africa",
-    population: 6600,
-    flag: "flags/sh.svg",
-  },
-  {
-    code: "kn",
-    name: "Saint Kitts and Nevis",
-    continent: "North America",
-    population: 52441,
-    flag: "flags/kn.svg",
-  },
+  //   {
+  //     code: "re",
+  //     name: "Réunion",
+  //     continent: "Africa",
+  //     population: 859959,
+  //     flag: "flags/re.svg",
+  //   },
+  //   {
+  //     code: "bl",
+  //     name: "Saint Barthélemy",
+  //     continent: "North America",
+  //     population: 10000,
+  //     flag: "flags/bl.svg",
+  //   },
+  //   {
+  //     code: "sh",
+  //     name: "Saint Helena, Ascension and Tristan da Cunha",
+  //     continent: "Africa",
+  //     population: 6600,
+  //     flag: "flags/sh.svg",
+  //   },
+  //   {
+  //     code: "kn",
+  //     name: "Saint Kitts and Nevis",
+  //     continent: "North America",
+  //     population: 52441,
+  //     flag: "flags/kn.svg",
+  //   },
   {
     code: "lc",
     name: "Saint Lucia",
@@ -1280,27 +1280,27 @@ const countries = [
     population: 181889,
     flag: "flags/lc.svg",
   },
-  {
-    code: "mf",
-    name: "Saint Martin",
-    continent: "North America",
-    population: 32000,
-    flag: "flags/mf.svg",
-  },
-  {
-    code: "pm",
-    name: "Saint Pierre and Miquelon",
-    continent: "North America",
-    population: 5888,
-    flag: "flags/pm.svg",
-  },
-  {
-    code: "vc",
-    name: "Saint Vincent and the Grenadines",
-    continent: "North America",
-    population: 110210,
-    flag: "flags/vc.svg",
-  },
+  //   {
+  //     code: "mf",
+  //     name: "Saint Martin",
+  //     continent: "North America",
+  //     population: 32000,
+  //     flag: "flags/mf.svg",
+  //   },
+  //   {
+  //     code: "pm",
+  //     name: "Saint Pierre and Miquelon",
+  //     continent: "North America",
+  //     population: 5888,
+  //     flag: "flags/pm.svg",
+  //   },
+  //   {
+  //     code: "vc",
+  //     name: "Saint Vincent and the Grenadines",
+  //     continent: "North America",
+  //     population: 110210,
+  //     flag: "flags/vc.svg",
+  //   },
   {
     code: "ws",
     name: "Samoa",
@@ -1315,13 +1315,13 @@ const countries = [
     population: 33785,
     flag: "flags/sm.svg",
   },
-  {
-    code: "st",
-    name: "Sao Tome and Principe",
-    continent: "Africa",
-    population: 211028,
-    flag: "flags/st.svg",
-  },
+  //   {
+  //     code: "st",
+  //     name: "Sao Tome and Principe",
+  //     continent: "Africa",
+  //     population: 211028,
+  //     flag: "flags/st.svg",
+  //   },
   {
     code: "sa",
     name: "Saudi Arabia",
@@ -1385,13 +1385,13 @@ const countries = [
     population: 2073894,
     flag: "flags/si.svg",
   },
-  {
-    code: "sb",
-    name: "Solomon Islands",
-    continent: "Oceania",
-    population: 652858,
-    flag: "flags/sb.svg",
-  },
+  // {
+  //   code: "sb",
+  //   name: "Solomon Islands",
+  //   continent: "Oceania",
+  //   population: 652858,
+  //   flag: "flags/sb.svg",
+  // },
   {
     code: "so",
     name: "Somalia",
@@ -1406,13 +1406,13 @@ const countries = [
     population: 57779622,
     flag: "flags/za.svg",
   },
-  {
-    code: "gs",
-    name: "South Georgia and the South Sandwich Islands",
-    continent: "Antarctica",
-    population: 30,
-    flag: "flags/gs.svg",
-  },
+  //   {
+  //     code: "gs",
+  //     name: "South Georgia and the South Sandwich Islands",
+  //     continent: "Antarctica",
+  //     population: 30,
+  //     flag: "flags/gs.svg",
+  //   },
   {
     code: "kr",
     name: "South Korea",
@@ -1443,7 +1443,7 @@ const countries = [
   },
   {
     code: "ps",
-    name: "State of Palestine",
+    name: "Palestine",
     continent: "Asia",
     population: 5400000,
     flag: "flags/ps.svg",
@@ -1462,13 +1462,13 @@ const countries = [
     population: 575991,
     flag: "flags/sr.svg",
   },
-  {
-    code: "sj",
-    name: "Svalbard and Jan Mayen",
-    continent: "Europe",
-    population: 2572,
-    flag: "flags/sj.svg",
-  },
+  //   {
+  //     code: "sj",
+  //     name: "Svalbard and Jan Mayen",
+  //     continent: "Europe",
+  //     population: 2572,
+  //     flag: "flags/sj.svg",
+  //   },
   {
     code: "se",
     name: "Sweden",
@@ -1532,13 +1532,13 @@ const countries = [
     population: 7889094,
     flag: "flags/tg.svg",
   },
-  {
-    code: "tk",
-    name: "Tokelau",
-    continent: "Oceania",
-    population: 1411,
-    flag: "flags/tk.svg",
-  },
+  //   {
+  //     code: "tk",
+  //     name: "Tokelau",
+  //     continent: "Oceania",
+  //     population: 1411,
+  //     flag: "flags/tk.svg",
+  //   },
   {
     code: "to",
     name: "Tonga",
@@ -1567,20 +1567,20 @@ const countries = [
     population: 5850908,
     flag: "flags/tm.svg",
   },
-  {
-    code: "tc",
-    name: "Turks and Caicos Islands",
-    continent: "North America",
-    population: 37665,
-    flag: "flags/tc.svg",
-  },
-  {
-    code: "tv",
-    name: "Tuvalu",
-    continent: "Oceania",
-    population: 11508,
-    flag: "flags/tv.svg",
-  },
+  //   {
+  //     code: "tc",
+  //     name: "Turks and Caicos Islands",
+  //     continent: "North America",
+  //     population: 37665,
+  //     flag: "flags/tc.svg",
+  //   },
+  //   {
+  //     code: "tv",
+  //     name: "Tuvalu",
+  //     continent: "Oceania",
+  //     population: 11508,
+  //     flag: "flags/tv.svg",
+  //   },
   {
     code: "tr",
     name: "Türkiye",
@@ -1616,13 +1616,13 @@ const countries = [
     population: 66460344,
     flag: "flags/gb.svg",
   },
-  {
-    code: "um",
-    name: "United States Minor Outlying Islands",
-    continent: "North America",
-    population: 300,
-    flag: "flags/um.svg",
-  },
+  //   {
+  //     code: "um",
+  //     name: "United States Minor Outlying Islands",
+  //     continent: "North America",
+  //     population: 300,
+  //     flag: "flags/um.svg",
+  //   },
   {
     code: "us",
     name: "United States of America",
@@ -1644,13 +1644,13 @@ const countries = [
     population: 32955400,
     flag: "flags/uz.svg",
   },
-  {
-    code: "vu",
-    name: "Vanuatu",
-    continent: "Oceania",
-    population: 292680,
-    flag: "flags/vu.svg",
-  },
+  //   {
+  //     code: "vu",
+  //     name: "Vanuatu",
+  //     continent: "Oceania",
+  //     population: 292680,
+  //     flag: "flags/vu.svg",
+  //   },
   {
     code: "ve",
     name: "Venezuela",
@@ -1679,13 +1679,13 @@ const countries = [
     population: 87000,
     flag: "flags/vi.svg",
   },
-  {
-    code: "wf",
-    name: "Wallis and Futuna",
-    continent: "Oceania",
-    population: 15289,
-    flag: "flags/wf.svg",
-  },
+  // {
+  //   code: "wf",
+  //   name: "Wallis and Futuna",
+  //   continent: "Oceania",
+  //   population: 15289,
+  //   flag: "flags/wf.svg",
+  // },
   {
     code: "eh",
     name: "Western Sahara",
@@ -1721,8 +1721,13 @@ const countries = [
 let correctAnswer = null;
 let answerAttempts = 6;
 let guesses = [];
+let gussedCountry = null;
 /*------------------------ Cached Element References ------------------------*/
-const flagImageElement = document.getElementById("flagsImage");
+const flagImageElement = document.querySelector("#flagsImage");
+const guessTextElement = document.querySelector("#guessTextBox");
+const guessButtonElement = document.querySelector("#guessBotton");
+const messageElement = document.querySelector("#message");
+
 /*-------------------------------- Functions --------------------------------*/
 function RandomFlag() {
   const randomIndex = Math.floor(Math.random() * countries.length);
@@ -1730,5 +1735,29 @@ function RandomFlag() {
   console.log(correctAnswer);
   flagImageElement.src = correctAnswer.flag;
 }
+function Guess(Event) {
+  // if guess button pressed inter the nested between two conditions
+  // if the gussed country is Correct display the whole array
+  const Val = guessTextElement.value.toLowerCase();
+  // console.log(Val);
+  if (Val === correctAnswer.name.toLowerCase()) {
+    console.log("Correct");
+    messageElement.textContent = "congratulation you have won";
+  } else {
+    console.log("You lose" + correctAnswer.name);
+    messageElement.textContent =
+      "You lose" + " and the correct answer is:  " + correctAnswer.name;
+  }
+}
+
 RandomFlag();
 /*----------------------------- Event Listeners -----------------------------*/
+guessButtonElement.addEventListener("click", Guess);
+// guessTextElement.addEventListener("input", Guess);
+
+window.addEventListener("keydown", (event) => {
+  // console.log(event);
+  if (event.code === "Enter") {
+    Guess();
+  }
+});
