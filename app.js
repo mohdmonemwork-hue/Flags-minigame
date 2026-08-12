@@ -1084,13 +1084,13 @@ const countries = [
     population: 195874740,
     flag: "flags/ng.svg",
   },
-  {
-    code: "nu",
-    name: "Niue",
-    continent: "Oceania",
-    population: 1624,
-    flag: "flags/nu.svg",
-  },
+  // {
+  //   code: "nu",
+  //   name: "Niue",
+  //   continent: "Oceania",
+  //   population: 1624,
+  //   flag: "flags/nu.svg",
+  // },
   //   {
   //     code: "nf",
   //     name: "Norfolk Island",
@@ -1828,6 +1828,11 @@ function DisplayGuessesHistory() {
     const GuessName = document.createElement("span");
     GuessName.classList.add("Guess-Name");
     GuessName.textContent = guess.name;
+    if(GuessName.textContent === correctAnswer.name){
+      GuessName.classList.add("GuessName-correct");
+    }else{
+      GuessName.classList.add("GuessName-incorrect");
+    }
 
     const GuessContinent = document.createElement("span");
     // GuessContinent.classList.add("Guess-Continent");
@@ -1848,11 +1853,11 @@ function DisplayGuessesHistory() {
     GuessPopulation.classList.add("Guess-Population");
 
     if (guess.population > correctAnswer.population) {
-      GuessPopulation.textContent =  "🔽";
+      GuessPopulation.textContent =  "⬇️";
       GuessPopulation.classList.add("GuessPopulation-Higher");
     } 
     else if (guess.population < correctAnswer.population) {
-      GuessPopulation.textContent =  "🔼";
+      GuessPopulation.textContent =  "⬆️";
       GuessPopulation.classList.add("GuessPopulation-Lower");
     } else {
       GuessPopulation.classList.add("GuessPopulation-correct");
@@ -1886,7 +1891,7 @@ guessButtonElement.addEventListener("click", Guess);
 window.addEventListener("keydown", (event) => {
   // console.log(event);
   if (event.code === "Enter") {
-    Guess();
+   Guess();
   }
 });
 playAgainButtonElement.addEventListener("click", Reset);
