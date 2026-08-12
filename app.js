@@ -1583,7 +1583,7 @@ const countries = [
   //   },
   {
     code: "tr",
-    name: "Türkiye",
+    name: "Turkiye",
     continent: "Asia",
     population: 82319724,
     flag: "flags/tr.svg",
@@ -1734,43 +1734,80 @@ const DisplayGuessesHistoryElement = document.querySelector(
 const playAgainButtonElement = document.querySelector("#playAgainButton");
 /*-------------------------------- Functions --------------------------------*/
 function RandomFlag() {
-  const randomIndex = Math.floor(Math.random() * countries.length);
-  correctAnswer = countries[randomIndex];
+  const random = Math.floor(Math.random() * countries.length);
+  correctAnswer = countries[random];
   console.log(correctAnswer);
   flagImageElement.src = correctAnswer.flag;
 }
 function Guess(Event) {
   // if guess button pressed inter the nested between two conditions
   // if the gussed country is Correct display the whole array
+
+  // if 0 attempts statment
   if (answerAttempts === 0) {
+    playAgainButtonElement.hidden = false;
+    guessTextElement.hidden = true;
+    guessButtonElement.hidden = true;
     return (messageElement.textContent = "no attempts left");
   }
+
+// save the value in text box in lower case
   const Val = guessTextElement.value.toLowerCase();
+  guessTextElement.value = "";
   // console.log(Val);
+
+// if the value is coorect and there is attempts left
   if (Val === correctAnswer.name.toLowerCase() && answerAttempts !== 0) {
     console.log("Correct");
+    guesses.push(correctAnswer); 
+    DisplayGuessesHistory();   
     messageElement.textContent =
       "congratulation you have guessed the correct answer ";
-  } else if (Val !== correctAnswer.name.toLowerCase() && answerAttempts !== 0) {
+    playAgainButtonElement.hidden = false;
+    guessTextElement.hidden = true;
+    guessButtonElement.hidden = true;
+  } 
+  
+// if the value is not correct and there is attempts left
+  else if (Val !== correctAnswer.name.toLowerCase() && answerAttempts !== 0) {
+    // store the rest of values related to the country
     gussedCountry = countries.find((counrty) => {
       return counrty.name.toLocaleLowerCase() === Val.toLocaleLowerCase();
     });
+
+    // store the gussed country inside the guesses array and suptract the attempts
     if (gussedCountry) {
       guesses.push(gussedCountry);
       console.log("Wrong");
       answerAttempts--;
       DisplayGuessesHistory();
-      messageElement.textContent = "attempts left: " + answerAttempts;
+      // in case of no attempts show the lose function
+      if (answerAttempts === 0) {
+        messageElement.textContent =
+          "You lose" + " and the correct answer is " + correctAnswer.name;
+        playAgainButtonElement.hidden = false;
+        guessTextElement.hidden = true;
+        guessButtonElement.hidden = true;
+      } 
+      //display and update the attempts
+      else {
+        messageElement.textContent = "attempts left: " + answerAttempts;
+      }
       console.log(guesses);
-    } else {
+    } 
+    else {
       console.log("no country with that name");
     }
-  } else {
+  } 
+  
+  else {
     console.log("You lose" + correctAnswer.name);
     messageElement.textContent =
       "You lose" + " and the correct answer is " + correctAnswer.name;
   }
 }
+
+// the country list function for the text box
 function FillCountryList() {
   countries.forEach((country) => {
     const option = document.createElement("option");
@@ -1811,10 +1848,11 @@ function DisplayGuessesHistory() {
     GuessPopulation.classList.add("Guess-Population");
 
     if (guess.population > correctAnswer.population) {
-      GuessPopulation.textContent = guess.population + "🔽";
+      GuessPopulation.textContent =  "🔽";
       GuessPopulation.classList.add("GuessPopulation-Higher");
-    } else if (guess.population < correctAnswer.population) {
-      GuessPopulation.textContent = guess.population + "🔼";
+    } 
+    else if (guess.population < correctAnswer.population) {
+      GuessPopulation.textContent =  "🔼";
       GuessPopulation.classList.add("GuessPopulation-Lower");
     } else {
       GuessPopulation.classList.add("GuessPopulation-correct");
@@ -1834,7 +1872,9 @@ function Reset() {
   DisplayGuessesHistoryElement.textContent = " ";
   messageElement.textContent = "";
   guessTextElement.value = "";
-
+  playAgainButtonElement.hidden = true;
+  guessTextElement.hidden = false;
+  guessButtonElement.hidden = false;
   RandomFlag();
 }
 FillCountryList();
