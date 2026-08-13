@@ -6,6 +6,9 @@
     <title>Flags game</title>
     <link rel="stylesheet" href="./Style.css" />
     <script defer src="./app.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
   </head>
   <body>
     <h1 id="message">Guess the Flag</h1>
@@ -19,9 +22,9 @@
       <button id="playAgainButton" hidden>Play Again</button>
     </div>
     <div id="GuessHistoryLabels" class="Guess-Row-Header">
-      <span>Country</span>
-      <span>Continent</span>
-      <span>Population</span>
+      <span id="Country">Country</span>
+      <span id="Continent">Continent</span>
+      <span id="Population">Population</span>
     </div>
     <div id="DisplayGuessesHistory"></div>
   </body>
