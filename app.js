@@ -489,13 +489,13 @@ const countries = [
     population: 2840,
     flag: "flags/fk.svg",
   },
-  {
-    code: "fo",
-    name: "Faroe Islands",
-    continent: "Europe",
-    population: 48497,
-    flag: "flags/fo.svg",
-  },
+  // {
+  //   code: "fo",
+  //   name: "Faroe Islands",
+  //   continent: "Europe",
+  //   population: 48497,
+  //   flag: "flags/fo.svg",
+  // },
   //   {
   //     code: "fm",
   //     name: "Federated States of Micronesia",

@@ -6,7 +6,7 @@ body {
   align-items: center;
   flex-direction: column;
   margin: 50px auto;
-  width: 50vw;
+  width: 70vw;
   padding-bottom: 10px;
   box-sizing: border-box;
   background-color: whitesmoke;
@@ -25,7 +25,7 @@ body {
   align-items: center;
   justify-content: center;
   width: 100%;
-  max-width: 620px;
+  max-width: 700px;
   margin-bottom: 20px;
   border: 2px solid black;
   box-sizing: border-box;
@@ -34,11 +34,16 @@ body {
 #textBox {
   display: flex;
   gap: 10px;
+  /* justify-content: center; */
+
   align-items: center;
-  width: 150%;
+  width: 100%;
   max-width: 600px;
-  box-sizing: border-box;
+  box-sizing:border-box;
   padding-bottom: 20px;
+  padding-right: 20px ;
+  /* overflow: hidden; */
+  /* overflow:auto; */
 }
 
 #guessTextBox {
@@ -169,7 +174,7 @@ body {
 }
 .GuessPopulation-Higher {
   color: #3a2c05;
-  background: #f0c34e;
+  background: #f41818;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -182,7 +187,7 @@ body {
 }
 .GuessPopulation-Lower {
   color: #ffffff;
-  background: #c9622f;
+  background: #3e56f6;
   display: inline-flex;
   align-items: center;
   justify-content: center;
